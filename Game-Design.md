@@ -2,4 +2,4 @@
 
 ## Inimigos
 
-![Javalino](images/javalino.jpg)
+![Javalino](https://github.com/camelo003/oyo/blob/master/images/javalino.jpg)
