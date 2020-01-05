@@ -4,7 +4,7 @@
 
 - RPG + Puzzle
 - Castlevania like (passar pelo mesmo lugar várias vezes pra resolver coisas)
-- combate rápido mais consistente (board game based)
+- combate rápido, mas consistente (board game based)
 - alterna entre topdown e batalha _"over the shoulder"_
 - combate: atacar ou desmontar peças
 - se derrota atacando, inimigo some temporariamente. Se derrota desmontando inimigo some permanentemente
