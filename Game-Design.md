@@ -1,6 +1,10 @@
 ## Insights
 
-### Consideraçõesiniciais
+### Game Core Loop
+
+`Cutscene 👉 andar pelo cenário 👉 conversar com npcs 👉 batalha`
+
+### Considerações Iniciais
 
 - RPG + Puzzle
 - Castlevania like (passar pelo mesmo lugar várias vezes pra resolver coisas)
