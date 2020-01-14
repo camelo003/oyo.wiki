@@ -12,13 +12,13 @@
     Eu gostaria de dar uma olhada!
 
   Amigo 2:
-    Não está pronto ainda, mas acho que que dá pra ter uma ideia.
+    Não está pronto ainda, mas acho que dá pra ter uma ideia.
 
   Amigo 2 entrega disquete para amigo 1.
 
   Amigo 1 em casa coloca o disquete no computador e olha para a tela.
 
-4. Visão topdown. Personagem trabalha em sua oficina quando caí sozinho por conta de um barulho e tremor repentino. Personagem diz para si mesmo:
+4. Visão topdown. Personagem trabalha em sua oficina quando cai sozinho por conta de um barulho e tremor repentino. Personagem diz para si mesmo:
 
    -- É melhor eu ir ver o que foi isso.
 
