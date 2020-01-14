@@ -30,11 +30,15 @@ Nesse momento o jogador tem o controle sobre o personagem. É possível interagi
 
 5. Visão topdown, agora do lado de fora de uma pequena oficina que fica na lateral de uma casa. A casa no entanto está com a frente destruída e um robô desligado e fumegante, parcialmente enfiado em um buraco na fachada. A casa está cercada por uma fita de isolamento e um guarda está parado na frente. Ao interagir com o guarda ocorre o diálogo:
 
+_**/// Aqui fico pensando, será que não é interessante o jogador sair da casa e já cair dentro de uma batalha com essa criatura, pra tentarmos fisgar o jogador pela ação antes de inserirmos muitos textos pra ele ler? Nesse caso acho que se ele perder já tacamos um game over, e pra vencer talvez já deixar bem óbvio que da pra resolver de duas formas. ///**_
+
   Personagem:
     O que foi isso!?
 
   Guarda:
     Mais um dos robôs da prefeitura. Deve ter dado problema de novo. É o terceiro só essa semana.
+
+_**/// Aí acho que fica interessante talvez o guarda falar que criaturas estranhas vindas de longe tem invadido o vilarejo, e voltamos pro conflito ali de alguém ficar e outro ir avisar o prefeito.///**_
 
   Personagem:
     Mas hoje é terça-feira!
@@ -60,6 +64,8 @@ Corta novamente para a tela de seleção de letras, mas agora com um aviso "Apen
 
   Guarda:
     Olha [novo nome escolhido], eu sei como você está se sentindo. Eu já passei por isso muitas vezes.
+
+_**///achei genial a limitação pro nome.///**_
 
   Personagem:
     Um robô da prefeitura já destruiu a sua casa?
@@ -113,7 +119,7 @@ Caso tente voltar para a oficina Personagem diz para si mesmo:
 Ao sair da área em direção a prefeitura o personagem sai de quadro e vemos o guarda dizer para si mesmo:
 
   Guarda:
-    Não tive tempo de aviso-lo sobre os esqueletos.
+    Não tive tempo de avisá-lo sobre os esqueletos.
 
 6. Transição para a batalha com efeito + trilha de batalha (estilo Pokemon Red/Blue/Yellow de Gameboy).
 
